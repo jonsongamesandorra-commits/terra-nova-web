@@ -45,3 +45,20 @@
 @media (max-width:1000px){.tiles{grid-template-columns:repeat(2,1fr)}.tile{min-height:260px}}
 @media (max-width:700px){.tiles{grid-template-columns:1fr}.tile{min-height:0;gap:10px}.tile svg{margin-bottom:6px}
 .gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}.shot:nth-child(n){grid-column:span 1;grid-row:span 1}.shot:first-child{grid-column:span 2}}
+
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+.step{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.step__n{display:grid;place-items:center;width:64px;height:64px;margin-bottom:10px;border:2px solid var(--ink);border-radius:50%;background:var(--sun);color:var(--ink);font:400 1.8rem var(--pixel);box-shadow:0 4px 0 var(--ink)}
+.step:not(:last-child)::after{content:"";position:absolute;top:32px;left:84px;right:-24px;border-top:3px dashed rgba(238,242,234,.35)}
+.step p{margin:0;color:rgba(238,242,234,.88)}
+.step code{display:inline-block;margin:10px 0 14px;padding:6px 14px;border-radius:10px;background:var(--ink);color:var(--sun);font:400 1.15rem var(--pixel)}
+.join__extra{display:flex;flex-wrap:wrap;gap:14px;margin-top:56px}
+@media (max-width:850px){.steps{grid-template-columns:1fr}.step:not(:last-child)::after{display:none}}
+
+.qa{border-top:2px solid var(--ink)}.qa:last-child{border-bottom:2px solid var(--ink)}
+.qa summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font:700 1.25rem var(--display);cursor:pointer;list-style:none}
+.qa summary::-webkit-details-marker{display:none}.qa summary:hover{color:var(--pine)}
+.qa summary::after{content:"";flex-shrink:0;width:11px;height:11px;margin-right:6px;border-right:3px solid var(--pine);border-bottom:3px solid var(--pine);transform:rotate(45deg);transition:transform .2s}
+.qa[open] summary::after{transform:rotate(-135deg)}
+.qa p{max-width:46rem;margin:0 0 24px;color:var(--muted)}
+.post__img{width:100%;max-width:44rem;aspect-ratio:16/9;object-fit:cover;margin:10px 0 4px;border:2px solid var(--ink);border-radius:18px}

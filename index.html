@@ -32,9 +32,10 @@
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="sr-only">Abrir menú</span><span></span><span></span><span></span></button>
       <nav class="primary-nav" id="primary-nav" aria-label="Principal">
         <a href="#proyecto">Proyecto</a>
-        <a href="#pilares">Pilares</a>
         <a href="#galeria">Galería</a>
         <a href="#novedades">Novedades</a>
+        <a href="#unirse">Cómo unirse</a>
+        <a href="#faq">Preguntas frecuentes</a>
         <a class="button button--sm is-soon" data-link="discord" aria-disabled="true" title="Próximamente"><span>Discord</span> <span class="soon-tag when-soon">pronto</span></a>
       </nav>
     </div>
@@ -49,7 +50,7 @@
           <p class="hero__lead">Terra Nova es un mundo compartido donde cada jugador deja huella: funda naciones, levanta ciudades y escribe la historia del mapa.</p>
           <div class="hero__actions">
             <a class="button is-soon" data-link="discord" aria-disabled="true" title="Próximamente"><span>Únete al Discord</span> <span class="soon-tag when-soon">pronto</span></a>
-            <a class="button button--ghost" href="#novedades">Ver novedades</a>
+            <a class="button button--ghost" href="#unirse">Cómo unirse</a>
           </div>
         </div>
         <img class="hero__logo" src="assets/images/logo-blanco.png" alt="Rosa de los vientos con las letras T y N, el logotipo de Terra Nova" width="720" height="729">
@@ -120,19 +121,35 @@
       </div>
     </section>
 
-    <section class="section join" id="participar">
-      <div class="container join__grid">
-        <div class="join__copy">
-          <h2>Entra cuando todo esté listo</h2>
-          <p>Estamos montando el Discord, la wiki y el servidor. Cada uno se activará aquí en cuanto esté disponible.</p>
-          <p><a class="button is-soon" data-link="discord" aria-disabled="true" title="Próximamente"><span>Únete al Discord</span> <span class="soon-tag when-soon">pronto</span></a></p>
+    <section class="section join" id="unirse">
+      <div class="container">
+        <div class="section-head"><h2>Cómo unirse</h2><p>Tres pasos y estás dentro. Mientras abrimos, puedes seguir el proyecto en el Discord.</p></div>
+        <ol class="steps">
+          <li class="step"><span class="step__n">1</span><h3>Abre Minecraft</h3><p>Necesitas Minecraft Java Edition, versión <strong>26.3</strong>.</p></li>
+          <li class="step"><span class="step__n">2</span><h3>Añade el servidor</h3><p>Ve a Multijugador, pulsa «Añadir servidor» y escribe esta dirección:</p>
+            <code>play.terranova-mc.es</code>
+            <button type="button" class="button button--sm is-soon" data-link="server" aria-disabled="true"><span class="when-soon">Próximamente</span><span class="when-ready">Copiar IP</span></button></li>
+          <li class="step"><span class="step__n">3</span><h3>¡Listo!</h3><p>Ya puedes jugar en Terra Nova con el resto de jugadores.</p></li>
+        </ol>
+        <div class="join__extra">
+          <a class="button is-soon" data-link="discord" aria-disabled="true" title="Próximamente"><span>Únete al Discord</span> <span class="soon-tag when-soon">pronto</span></a>
+          <a class="button button--ghost is-soon" data-link="wiki" aria-disabled="true"><span class="when-soon">Wiki · próximamente</span><span class="when-ready">Visitar la wiki</span></a>
         </div>
-        <ul class="connect-list">
-          <li class="connect-item"><div><span class="label">Servidor de Minecraft Java</span><code>play.terranova-mc.es</code></div>
-            <button type="button" class="button button--sm button--ghost is-soon" data-link="server" aria-disabled="true"><span class="when-soon">Próximamente</span><span class="when-ready">Copiar IP</span></button></li>
-          <li class="connect-item"><div><span class="label">Wiki del proyecto</span><code>wiki.terranova-mc.es</code></div>
-            <a class="button button--sm button--ghost is-soon" data-link="wiki" aria-disabled="true"><span class="when-soon">Próximamente</span><span class="when-ready">Visitar</span></a></li>
-        </ul>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div class="container faq__grid">
+        <h2>Preguntas frecuentes</h2>
+        <div class="faq__list">
+          <details class="qa" open><summary>¿Qué es Terra Nova?</summary><p>Terra Nova es un mundo de Minecraft compartido donde los jugadores fundan naciones, levantan ciudades y escriben la historia del mapa. Está en desarrollo y vamos contando el avance en Novedades.</p></details>
+          <details class="qa"><summary>¿Qué versión de Minecraft necesito?</summary><p>Minecraft Java Edition, versión 26.3.</p></details>
+          <details class="qa"><summary>¿Cómo me conecto al servidor?</summary><p>Añade la dirección play.terranova-mc.es en Multijugador. Los pasos están en «Cómo unirse». Cuando el servidor abra, lo anunciaremos en Novedades y en el Discord.</p></details>
+          <details class="qa"><summary>¿Necesito experiencia en rol para jugar?</summary><p>Todavía estamos definiendo cómo será la experiencia de rol. Lo explicaremos aquí y en el Discord antes de abrir.</p></details>
+          <details class="qa"><summary>¿Cómo funcionan las naciones?</summary><p>Cada comunidad decide cómo se gobierna. Los detalles (cómo se funda una nación, requisitos y límites) los estamos cerrando y los publicaremos antes de la apertura.</p></details>
+          <details class="qa"><summary>¿Es obligatorio el PvP?</summary><p>Aún no está decidido. Lo publicaremos aquí y en el Discord.</p></details>
+          <details class="qa"><summary>¿Habrá wipes o temporadas?</summary><p>Aún no está decidido. Lo publicaremos aquí y en el Discord.</p></details>
+        </div>
       </div>
     </section>
   </main>

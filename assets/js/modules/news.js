@@ -8,6 +8,12 @@ function el(tag, cls, text) {
   return node;
 }
 
+function img(src, alt) {
+  const i = el("img", "post__img");
+  i.src = src; i.alt = alt || ""; i.loading = "lazy";
+  return i;
+}
+
 function renderPost(p, full) {
   const post = el("article", "post");
   post.id = p.id;
@@ -19,7 +25,8 @@ function renderPost(p, full) {
   if (full) title.textContent = p.titulo;
   else { const a = el("a", "", p.titulo); a.href = `noticias.html#${p.id}`; title.append(a); }
   post.append(title, el("p", "post__summary", p.resumen));
-  if (full) (p.cuerpo || []).forEach((t) => post.append(el("p", "post__body", t)));
+  if (p.imagen) post.append(img(p.imagen, p.alt));
+  if (full) (p.cuerpo || []).forEach((t) => post.append(typeof t === "string" ? el("p", "post__body", t) : img(t.imagen, t.alt)));
   return post;
 }
 
