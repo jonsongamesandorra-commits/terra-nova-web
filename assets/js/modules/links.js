@@ -6,6 +6,7 @@ export async function initLinks() {
   document.querySelectorAll("[data-link]").forEach((el) => {
     const value = cfg[el.dataset.link];
     if (!value) return;
+    el.hidden = false;
     el.classList.remove("is-soon");
     el.removeAttribute("aria-disabled");
     el.removeAttribute("title");

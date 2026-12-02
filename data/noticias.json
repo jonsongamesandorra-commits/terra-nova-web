@@ -19,8 +19,8 @@
     "id": "discord-casi-listo",
     "fecha": "2026-12-02",
     "tipo": "progreso",
-    "titulo": "¡Nuestro discord está casi listo",
+    "titulo": "¡Nuestro discord está casi listo!",
     "resumen": "Tras la apertura del servidor y la llegada de nuestros primeros usuarios, ya podemos decir que la mayoría de sistemas están cogiendo forma. Tickets, welcomer... ¡poco a poco!",
-    "cuerpo": ["Tras la apertura del servidor y la llegada de nuestros primeros usuarios, ya podemos decir que la mayoría de sistemas están cogiendo forma. Tickets, welcomer... ¡poco a poco!"]
+    "cuerpo": ["Tras la apertura oficial del servidor y la incorporación de nuestros primeros usuarios, podemos confirmar que nuestro Discord está avanzando a buen ritmo. La mayoría de los sistemas principales ya se encuentran en fase de desarrollo avanzado, incluyendo herramientas como el sistema de tickets, el welcomer y otras funcionalidades destinadas a mejorar la organización de la comunidad. Aunque todavía quedan algunos detalles por pulir e implementar, cada vez estamos más cerca de terminar el trabajo en el servidor. ¡Seguimos trabajando para que todo esté a punto!"]
   }
 ]

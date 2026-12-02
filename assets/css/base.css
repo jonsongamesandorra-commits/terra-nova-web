@@ -13,8 +13,9 @@ h3{font-weight:700;font-size:1.35rem;margin-bottom:10px}
 :focus-visible{outline:3px solid var(--sun);outline-offset:3px}
 ::selection{background:var(--sun);color:var(--ink)}
 .container{width:min(var(--container),calc(100% - 40px));margin-inline:auto}
-.section{padding-block:clamp(72px,10vw,128px)}
+.section{padding-block:clamp(56px,7.5vw,96px)}
 .sr-only{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
 .skip-link{position:fixed;z-index:1000;top:10px;left:10px;padding:10px 14px;transform:translateY(-150%);background:#fff;color:#000}
 .skip-link:focus{transform:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+[hidden]{display:none!important}
