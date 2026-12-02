@@ -44,7 +44,8 @@
 .hero__logo{order:-1;width:min(60%,280px);margin:0}
 .section-head{flex-direction:column;align-items:start}}
 
-.hero--photo{background:linear-gradient(90deg,rgba(8,21,15,.88) 0%,rgba(8,21,15,.45) 60%,rgba(8,21,15,.2) 100%),url(../images/hero.webp) center/cover var(--pine)}
+.hero--photo{background:linear-gradient(90deg,rgba(8,21,15,.9) 0%,rgba(8,21,15,.6) 50%,rgba(8,21,15,.15) 100%),url(../images/hero.webp) center/cover var(--pine)}
 .hero--photo::before{display:none}
 .faq__grid{display:grid;grid-template-columns:1fr 1.7fr;gap:clamp(36px,7vw,100px);align-items:start}
 @media (max-width:1020px){.faq__grid{grid-template-columns:1fr}}
+.hero--photo .hero__logo{filter:drop-shadow(0 12px 30px rgba(0,0,0,.5))}

@@ -35,7 +35,7 @@ export async function initNews() {
   const host = latest || document.querySelector("[data-news-all]");
   if (!host) return;
   try {
-    const posts = await (await fetch("data/noticias.json")).json();
+    const posts = await (await fetch("data/noticias.json", { cache: "no-store" })).json();
     posts.sort((a, b) => b.fecha.localeCompare(a.fecha));
     host.replaceChildren(...(latest ? posts.slice(0, 3) : posts).map((p) => renderPost(p, !latest)));
     if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();

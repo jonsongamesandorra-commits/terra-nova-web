@@ -33,7 +33,7 @@ Edita `data/site.json`; cada botón "pronto" se activa solo:
 
 ## Capturas, fondo del inicio y FAQ
 - Galería: guarda las capturas en `assets/images/galeria/` y cambia cada `<figure class="shot shot--empty">…` de `index.html` por `<figure class="shot"><img src="assets/images/galeria/x.webp" alt="…" loading="lazy"><figcaption>…</figcaption></figure>`.
-- Fondo del inicio: guarda `assets/images/hero.webp` (2560×1440, menos de 400 KB) y en `index.html` cambia `<section class="hero" id="inicio">` por `<section class="hero hero--photo" id="inicio">`.
+- Fondo del inicio: guarda `assets/images/hero.webp` (2560 px de ancho, menos de 400 KB); ya está activado con la clase `hero--photo` en `index.html`.
 - Preguntas frecuentes: cada una es un bloque `<details class="qa"><summary>Pregunta</summary><p>Respuesta</p></details>` en `index.html`.
 
 ## No subir al repo

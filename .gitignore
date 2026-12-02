@@ -1,0 +1,5 @@
+VentureChat/
+*.jar
+PlayerData/
+node_modules/
+.DS_Store
