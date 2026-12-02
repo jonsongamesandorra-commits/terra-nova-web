@@ -1,7 +1,7 @@
 [
   {
     "id": "primera-version-web",
-    "fecha": "2026-11-09",
+    "fecha": "2026-11-30",
     "tipo": "progreso",
     "titulo": "Primera versión de la web",
     "resumen": "Terra Nova ya tiene casa en internet. Es una primera versión y la iremos mejorando a medida que avance el proyecto.",
@@ -9,10 +9,18 @@
   },
   {
     "id": "discord-en-camino",
-    "fecha": "2026-11-09",
+    "fecha": "2026-11-10",
     "tipo": "novedad",
     "titulo": "Estamos preparando el Discord",
-    "resumen": "Esta semana abrimos el servidor de la comunidad. Cuando esté listo, el enlace aparecerá en esta web.",
+    "resumen": "Esta semana abrimos el servidor de la comunidad. Seguiremos trabajando en él y, cuando todo esté listo para que entréis, el enlace aparecerá en esta web.",
     "cuerpo": ["El Discord será el punto de encuentro para seguir el proyecto, resolver dudas y conocer a quienes van a construir Terra Nova."]
+  },
+  {
+    "id": "discord-casi-listo",
+    "fecha": "2026-12-02",
+    "tipo": "progreso",
+    "titulo": "¡Nuestro discord está casi listo",
+    "resumen": "Tras la apertura del servidor y la llegada de nuestros primeros usuarios, ya podemos decir que la mayoría de sistemas están cogiendo forma. Tickets, welcomer... ¡poco a poco!",
+    "cuerpo": ["Tras la apertura del servidor y la llegada de nuestros primeros usuarios, ya podemos decir que la mayoría de sistemas están cogiendo forma. Tickets, welcomer... ¡poco a poco!"]
   }
 ]
