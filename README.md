@@ -1,4 +1,4 @@
-# Terra Nova — web oficial
+# Terranova — web oficial
 
 Sitio estático (HTML + CSS + JS, sin build) publicado con GitHub Pages en `www.terranova-mc.es`.
 Para probarlo en local usa Live Server (VS Code): los datos se cargan con `fetch`, no funciona abriendo el HTML con doble clic.

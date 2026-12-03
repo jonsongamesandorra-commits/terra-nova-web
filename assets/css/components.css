@@ -108,3 +108,17 @@
 @media (max-width:700px){.post--img{grid-template-columns:1fr}.post--img>.post__thumb{grid-column:1;grid-row:auto;order:-1;margin-bottom:6px}}
 
 @media (max-width:700px){.tiles{grid-template-columns:repeat(2,1fr);gap:12px}.tile{padding:18px 16px;border-radius:18px}.tile h3{font-size:1.1rem;margin-bottom:6px}.tile p{margin:0;font-size:.88rem}.tile ul{display:none}.tile__dir{margin-bottom:8px;font-size:2.4rem}}
+
+/* Pilares en cruz: N arriba, O izquierda, E derecha, S abajo. En pantallas pequeñas pasan a 2x2 */
+.tiles__compass{display:none}
+@media (min-width:901px){
+.tiles{grid-template-columns:repeat(3,1fr);grid-template-areas:". n ." "o c e" ". s .";gap:18px}
+.tile{display:grid;grid-template-columns:62px 1fr;column-gap:14px;align-content:start;min-height:0;padding:24px}
+.tile>:not(.tile__dir){grid-column:2}
+.tile__dir{grid-row:1/span 3;margin:0;font-size:3.2rem}
+.tile h3{margin-bottom:6px}
+.tile p{margin:0 0 14px}
+.tile--n{grid-area:n}.tile--e{grid-area:e}.tile--s{grid-area:s}.tile--o{grid-area:o}
+.tiles__compass{display:grid;grid-area:c;place-items:center}
+.tiles__compass img{width:min(100%,210px);padding:14px;border:2px solid var(--ink);border-radius:50%;background:var(--pine);box-shadow:0 5px 0 var(--ink)}
+}

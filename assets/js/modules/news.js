@@ -107,7 +107,7 @@ export async function initNews() {
     const post = posts.find((p) => p.id === id);
     if (post) {
       head.hidden = true;
-      document.title = `${post.titulo} — Terra Nova`;
+      document.title = `${post.titulo} — Terranova`;
       host.replaceChildren(renderArticle(post));
     } else {
       head.hidden = false;
